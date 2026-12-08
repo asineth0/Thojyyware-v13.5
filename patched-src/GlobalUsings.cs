@@ -1,0 +1,16 @@
+﻿global using Action = System.Action;
+global using Object = UnityEngine.Object;
+global using CameraCallback = UnityEngine.Camera.CameraCallback;
+global using MinMaxCurve = UnityEngine.ParticleSystem.MinMaxCurve;
+global using MinMaxGradient = UnityEngine.ParticleSystem.MinMaxGradient;
+global using MainModule = UnityEngine.ParticleSystem.MainModule;
+global using EmissionModule = UnityEngine.ParticleSystem.EmissionModule;
+global using ShapeModule = UnityEngine.ParticleSystem.ShapeModule;
+global using VelocityOverLifetimeModule = UnityEngine.ParticleSystem.VelocityOverLifetimeModule;
+global using ColorOverLifetimeModule = UnityEngine.ParticleSystem.ColorOverLifetimeModule;
+global using SizeOverLifetimeModule = UnityEngine.ParticleSystem.SizeOverLifetimeModule;
+global using RotationOverLifetimeModule = UnityEngine.ParticleSystem.RotationOverLifetimeModule;
+global using NoiseModule = UnityEngine.ParticleSystem.NoiseModule;
+global using CollisionModule = UnityEngine.ParticleSystem.CollisionModule;
+global using Burst = UnityEngine.ParticleSystem.Burst;
+global using EmitParams = UnityEngine.ParticleSystem.EmitParams;

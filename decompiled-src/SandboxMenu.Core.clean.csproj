@@ -1,0 +1,29 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>SandboxMenu.Core</AssemblyName>
+    <RootNamespace />
+    <TargetFramework>net48</TargetFramework>
+    <LangVersion>12.0</LangVersion>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <Nullable>disable</Nullable>
+    <NoWarn>$(NoWarn);CS0169;CS0414;CS0649;CS8500;CS8509</NoWarn>
+  </PropertyGroup>
+
+  <!--
+    This project is the decompiled source of SandboxMenu.Core.dll. It needs the game's reference
+    assemblies to compile; point these at your Unturned install's Managed folder:
+
+      <Reference Include="Assembly-CSharp"><HintPath>...\Unturned_Data\Managed\Assembly-CSharp.dll</HintPath></Reference>
+      <Reference Include="UnityEngine.CoreModule"><HintPath>...\Unturned_Data\Managed\UnityEngine.CoreModule.dll</HintPath></Reference>
+      ... (all UnityEngine.* modules listed in the assembly references)
+      <Reference Include="com.rlabrecque.steamworks.net"><HintPath>...\Managed\com.rlabrecque.steamworks.net.dll</HintPath></Reference>
+      <Reference Include="SDG.Glazier.Runtime"><HintPath>...\Managed\SDG.Glazier.Runtime.dll</HintPath></Reference>
+      <Reference Include="SDG.NetPak.Runtime"><HintPath>...\Managed\SDG.NetPak.Runtime.dll</HintPath></Reference>
+      <Reference Include="SDG.NetTransport"><HintPath>...\Managed\SDG.NetTransport.dll</HintPath></Reference>
+      <Reference Include="Unity.Postprocessing.Runtime"><HintPath>...\Managed\Unity.Postprocessing.Runtime.dll</HintPath></Reference>
+
+    The embedded resources are kept separately in out/sm_assets/ and are intentionally not
+    part of this source tree.
+  -->
+</Project>

@@ -1,0 +1,1534 @@
+{
+ ".140257": {
+  "sha256": "466d22ba9048093dee72ea6c08a80ebd4da8eec730d0ca6487819d125768c1af",
+  "size": 3155
+ },
+ ".72cf88": {
+  "sha256": "b2bc61fce702210e472d09db4118f0bc5cabcb2d7f4ff543cc1939a687ab4dbd",
+  "size": 4058
+ },
+ ".e5f6ea": {
+  "sha256": "dd599c10f4e644b53c83176c00979b5d692ca377f774a3f548e1785510bc46e6",
+  "size": 1000
+ },
+ "res/ArgonAssets/Chams/AbyssalVoidPlasma.png": {
+  "sha256": "a19e850a38f2218a9f4bec7c48691c587aef2f9f850dcee9ec205b60ae394a36",
+  "size": 533145,
+  "thae_plain_len": 533145
+ },
+ "res/ArgonAssets/Chams/AkatsukiBloodCloud.png": {
+  "sha256": "8e137a1ddce9f5a6cf345a8f8fcd19084b8c0c870bdbbe051a306cde8c7824ba",
+  "size": 460320,
+  "thae_plain_len": 460320
+ },
+ "res/ArgonAssets/Chams/ArcaneRunes.png": {
+  "sha256": "8364547510cd0814aa1a0d3286f8405a14cca996cbcaef383e32754e9248a8cb",
+  "size": 88237,
+  "thae_plain_len": 88237
+ },
+ "res/ArgonAssets/Chams/ArcticPrismCrystal.png": {
+  "sha256": "9e6ae01aa2716365d9eccc12697e71c43b9701311bf522306ec00613b7e1c190",
+  "size": 398274,
+  "thae_plain_len": 398274
+ },
+ "res/ArgonAssets/Chams/ArgonMonogramMatrix.png": {
+  "sha256": "00ade622ca36024249371e5e2cb38ab347198d17418a8bfa1f34c75f43ac2cfd",
+  "size": 68190,
+  "thae_plain_len": 68190
+ },
+ "res/ArgonAssets/Chams/AsiimovMecha.png": {
+  "sha256": "0104a668df942887b84c93596b731f4440f320176e2fce0d1e450619bcf69cc4",
+  "size": 462032,
+  "thae_plain_len": 462032
+ },
+ "res/ArgonAssets/Chams/AuroraBorealisCurtain.png": {
+  "sha256": "250654ddb2eee0fe5c2a56a7f1c6ec99eff4621b685b258048eaec40110729f7",
+  "size": 169262,
+  "thae_plain_len": 169262
+ },
+ "res/ArgonAssets/Chams/BioHelix.png": {
+  "sha256": "19eb0ae3f8ec716e8bd9e6dcc8b537ea250bd899b1a549a0f53ad811928c1972",
+  "size": 44934,
+  "thae_plain_len": 44934
+ },
+ "res/ArgonAssets/Chams/BioluminescentAbyss.png": {
+  "sha256": "ddd571eeee201b4b4baec1d44a5feb0fee12eeb08689932fa341324b2742344e",
+  "size": 663549,
+  "thae_plain_len": 663549
+ },
+ "res/ArgonAssets/Chams/BismuthHopperCrystal.png": {
+  "sha256": "4d8716dc469ddc277d435e397476335cf337292fc1865fd4efbaa4a0202b48f4",
+  "size": 646025,
+  "thae_plain_len": 646025
+ },
+ "res/ArgonAssets/Chams/BlackholeEventHorizon.png": {
+  "sha256": "e3d0b754cf904b170ccaa5b62bb138e9c18891cbe6eabfce17f1235b0804e8f7",
+  "size": 85968,
+  "thae_plain_len": 85968
+ },
+ "res/ArgonAssets/Chams/BloodMoonKatanaWave.png": {
+  "sha256": "478410a131928e7b44b7bc495e08db1e3d5a4fcc38e12d4690b513bd9a739e9b",
+  "size": 430107,
+  "thae_plain_len": 430107
+ },
+ "res/ArgonAssets/Chams/CaseHardenedGem.png": {
+  "sha256": "69dec2aa7dc916fb907bd919e5df1ba7c23b2af025e07b688717df382884b63d",
+  "size": 622473,
+  "thae_plain_len": 622473
+ },
+ "res/ArgonAssets/Chams/CausticDiamond.png": {
+  "sha256": "85f139227bf8d05f94276eb96cf8bd5d0c6f15a14f4f4838bec67eb777cb4daa",
+  "size": 286171,
+  "thae_plain_len": 286171
+ },
+ "res/ArgonAssets/Chams/CelestialStainedGlass.png": {
+  "sha256": "45657d14e3de1afa39553c5c170f2bbde3a9f58f7f8e4bdd9876d81205c5fdb3",
+  "size": 783822,
+  "thae_plain_len": 783822
+ },
+ "res/ArgonAssets/Chams/CircuitTrace.png": {
+  "sha256": "87749688434a8a8816811039b9274ee00ae84fb8b37ea7024df57d2a125dc411",
+  "size": 76096,
+  "thae_plain_len": 76096
+ },
+ "res/ArgonAssets/Chams/CyberneticHexPulse.png": {
+  "sha256": "591c5370012449f7a0349014809062913501a5be1ae424170c55b26e19400c43",
+  "size": 199167,
+  "thae_plain_len": 199167
+ },
+ "res/ArgonAssets/Chams/DamascusRoseGold.png": {
+  "sha256": "67c04059eea3cdb2d104cd5514939931c2ef9d2e94de74f22d030330a1d69737",
+  "size": 195297,
+  "thae_plain_len": 195297
+ },
+ "res/ArgonAssets/Chams/DamascusTimascusTri.png": {
+  "sha256": "bbf83b3eaa3e2fa114c5b23cdbfedab59a53af757781e99ca5b8c0fad52b8373",
+  "size": 510742,
+  "thae_plain_len": 510742
+ },
+ "res/ArgonAssets/Chams/DamascusTopo.png": {
+  "sha256": "c9085e66e017aed75c632f60422a1dd787c4d67b229d3cd52fe21e0ae7147acc",
+  "size": 190810,
+  "thae_plain_len": 190810
+ },
+ "res/ArgonAssets/Chams/DarkMatterSingularity.png": {
+  "sha256": "b01019cc797b2ce077864a9b7f1050f3d9034aefb47c48b4395efa765f819869",
+  "size": 269035,
+  "thae_plain_len": 269035
+ },
+ "res/ArgonAssets/Chams/DiamondStarlightLuxury.png": {
+  "sha256": "3132dc6cf0e06523e6535a4e513f5100fc6490821758d8f2ccc30857bd9cd952",
+  "size": 790638,
+  "thae_plain_len": 790638
+ },
+ "res/ArgonAssets/Chams/DomainInfiniteVoid.png": {
+  "sha256": "d6532c2f136757d0884b9c6db061eb1d0f860a848e895ce1a48c5bec66e4a674",
+  "size": 687389,
+  "thae_plain_len": 687389
+ },
+ "res/ArgonAssets/Chams/DopplerWave.png": {
+  "sha256": "7140afae45e4d5c4679bfbd3a42d250d3954baf799482ff5e2693f90e026b384",
+  "size": 519619,
+  "thae_plain_len": 519619
+ },
+ "res/ArgonAssets/Chams/DragonLoreFiligree.png": {
+  "sha256": "657e96055720a1b88ad2b741bf9da1f7768c43520269c0e7ec889f680d502902",
+  "size": 806877,
+  "thae_plain_len": 806877
+ },
+ "res/ArgonAssets/Chams/DragonScales.png": {
+  "sha256": "b2863ad7a77526564e459f2e5c50dfdd2d13c0130dc79732c96c791848a40a9e",
+  "size": 26884,
+  "thae_plain_len": 26884
+ },
+ "res/ArgonAssets/Chams/EdgerunnerCyberSpine.png": {
+  "sha256": "a1aecd191a1ff06e85cf55612925599849b40a5dab281742e2253be1530cd65c",
+  "size": 720894,
+  "thae_plain_len": 720894
+ },
+ "res/ArgonAssets/Chams/EmeraldJadeDragon.png": {
+  "sha256": "a2a01140d01967d5be04f5b535e9cb3bf3744ac55306dcec39de2aee57064bcb",
+  "size": 708076,
+  "thae_plain_len": 708076
+ },
+ "res/ArgonAssets/Chams/EvangelionATField.png": {
+  "sha256": "49a4b162fa1dea5c2e8b3264cb5b878bccdd7ee13e7f83140fd2a0602f5e091b",
+  "size": 661702,
+  "thae_plain_len": 661702
+ },
+ "res/ArgonAssets/Chams/FX_CausticWeb.png": {
+  "sha256": "322f114d49674ddca5dde4d2588de01c55737d3815e22da348d0564f9bd0dba2",
+  "size": 25994,
+  "thae_plain_len": 25994
+ },
+ "res/ArgonAssets/Chams/FX_CursedRunes.png": {
+  "sha256": "41d41faf0cdf415945b2c23c9a0484b8641a4ef1740b819fbf3ec44a18d420e2",
+  "size": 27584,
+  "thae_plain_len": 27584
+ },
+ "res/ArgonAssets/Chams/FX_EmberSparks.png": {
+  "sha256": "2c30c8789cf0e3278b554e8eecafaa4fd9e88f37cbb38e434c6422111f547a43",
+  "size": 44365,
+  "thae_plain_len": 44365
+ },
+ "res/ArgonAssets/Chams/FX_GoldKintsugi.png": {
+  "sha256": "a6e9f82a93cbd9a69e2f9e202b4fcb4fa70d54f7b9f62f372fd3bc42ec22bda4",
+  "size": 22063,
+  "thae_plain_len": 22063
+ },
+ "res/ArgonAssets/Chams/FX_HoloScanlines.png": {
+  "sha256": "7fc961f735c2c7449b0651bae3bdc542d1f2a6da8d5c64c42186746fd4ead980",
+  "size": 1545,
+  "thae_plain_len": 1545
+ },
+ "res/ArgonAssets/Chams/FX_IridescentSheen.png": {
+  "sha256": "82b4144888f6e4afa5b839f35c728e1466db2170e8e391811b031cd7f31fde09",
+  "size": 48181,
+  "thae_plain_len": 48181
+ },
+ "res/ArgonAssets/Chams/FX_LightningArcs.png": {
+  "sha256": "69ba64cda1bfe17cf96730867cae9336f29d10547e65cf14fc88112944cd9d94",
+  "size": 62699,
+  "thae_plain_len": 62699
+ },
+ "res/ArgonAssets/Chams/FX_SakuraDrift.png": {
+  "sha256": "d2cead9f537ccb76d1c92474f7ee165d3ad5f969b8521f3e2081d61656bf49d6",
+  "size": 2529,
+  "thae_plain_len": 2529
+ },
+ "res/ArgonAssets/Chams/FX_SparkleGlints.png": {
+  "sha256": "7d273dcdae22e7ba070f426e03b81542965f44d3a01ae705c0d9fda272817637",
+  "size": 51817,
+  "thae_plain_len": 51817
+ },
+ "res/ArgonAssets/Chams/FX_StarfieldDust.png": {
+  "sha256": "39214ed225ef0ca0e287280c843a8c578584fea6c6416198a05d821b31001e8e",
+  "size": 3516,
+  "thae_plain_len": 3516
+ },
+ "res/ArgonAssets/Chams/FadeSpectrumWave.png": {
+  "sha256": "0a1c5cb636bef9c45b069e39c74bf060d1e10883c4a25b149e7101249bb466a7",
+  "size": 184396,
+  "thae_plain_len": 184396
+ },
+ "res/ArgonAssets/Chams/ForgedCarbonGoldLeaf.png": {
+  "sha256": "d9406141c69959cd412f26b4800786b94a8b4fa02b1fdd50a81ab939d541d3e6",
+  "size": 718540,
+  "thae_plain_len": 718540
+ },
+ "res/ArgonAssets/Chams/GlitchCyberwareHUD.png": {
+  "sha256": "2a223e7a6e28ad62335abcdf168e26a95689ae917ddfaa53a517bbc3a8c41b10",
+  "size": 4095,
+  "thae_plain_len": 4095
+ },
+ "res/ArgonAssets/Chams/GungnirNorseRunes.png": {
+  "sha256": "81872fd9509136ac95831c05cb8e62e8bbaf35c26dc161587b67facae0cc2dd7",
+  "size": 780277,
+  "thae_plain_len": 780277
+ },
+ "res/ArgonAssets/Chams/HexCyberGrid.png": {
+  "sha256": "b5bb11015b60288e25eb61072990e087b37fc000268fd493dae1b29c76d9f672",
+  "size": 146719,
+  "thae_plain_len": 146719
+ },
+ "res/ArgonAssets/Chams/HoloIridescentFoil.png": {
+  "sha256": "f50704539b6efbfab92a9e879cbc5982dee2c67cd20435bf76242aa4f7d7ea3d",
+  "size": 465176,
+  "thae_plain_len": 465176
+ },
+ "res/ArgonAssets/Chams/HowlHellhoundFlame.png": {
+  "sha256": "2c12dae9ebfc5888e7b26ad2418d65e4d33a10d65881a11371e089696e99fccb",
+  "size": 515508,
+  "thae_plain_len": 515508
+ },
+ "res/ArgonAssets/Chams/HyperBeastFury.png": {
+  "sha256": "54359d089dcbc2adbbb10d4c3a7cf1e1072095f64baad070cd458b27678f5bd8",
+  "size": 679228,
+  "thae_plain_len": 679228
+ },
+ "res/ArgonAssets/Chams/ImperialEmeraldJade.png": {
+  "sha256": "4550bb4692f8210cfc3f933c18170ae9274b95e815557be14f569ade31782950",
+  "size": 345400,
+  "thae_plain_len": 345400
+ },
+ "res/ArgonAssets/Chams/InfernalHellfireSoul.png": {
+  "sha256": "bb7dd2bffb385e6761685026488b9139e2e469c591f3ff51ce6589728a231921",
+  "size": 377548,
+  "thae_plain_len": 377548
+ },
+ "res/ArgonAssets/Chams/JaggedLightning.png": {
+  "sha256": "145db20f78f7d4147fcc708bff7db4c495d70688eab2d9a6f99637bb26121d90",
+  "size": 124630,
+  "thae_plain_len": 124630
+ },
+ "res/ArgonAssets/Chams/KoiDragonWave.png": {
+  "sha256": "4dded9314a786a2541f9f4d4f4c128ff754a7b07715084161e79731957b0b0f0",
+  "size": 667269,
+  "thae_plain_len": 667269
+ },
+ "res/ArgonAssets/Chams/LaserTopographyContour.png": {
+  "sha256": "d09027c14f6875f70e9d5fb739fdc62da08d7c76529a85bcdf6617ca127a5cf4",
+  "size": 293082,
+  "thae_plain_len": 293082
+ },
+ "res/ArgonAssets/Chams/LavaCracks.png": {
+  "sha256": "77df34fbde0dd40ca64c03ad4db88a7c9a0461232c027e0fa07d73bb72866422",
+  "size": 336464,
+  "thae_plain_len": 336464
+ },
+ "res/ArgonAssets/Chams/LiquidMercuryChrome.png": {
+  "sha256": "39bc334458f3a3c2a9fd79184164442b18d37fe4c28dd345d3c81e88cbad064f",
+  "size": 827289,
+  "thae_plain_len": 827289
+ },
+ "res/ArgonAssets/Chams/MatrixRain.png": {
+  "sha256": "f5646d85d3fd6b6348d26c1a6d2c82f11aa87161a0ae3628cc1b3da3a17a6e1e",
+  "size": 71979,
+  "thae_plain_len": 71979
+ },
+ "res/ArgonAssets/Chams/MedusaGorgonScales.png": {
+  "sha256": "b741cb721006d5db14ecc91a48e5b0c83c0c58199036a02498d6d96a56885048",
+  "size": 724298,
+  "thae_plain_len": 724298
+ },
+ "res/ArgonAssets/Chams/MotherOfPearlAbalone.png": {
+  "sha256": "090c16f88c37f7027a72454df764e027ddd591e71b74eab4d728909045888753",
+  "size": 700262,
+  "thae_plain_len": 700262
+ },
+ "res/ArgonAssets/Chams/NebulaSwirl.png": {
+  "sha256": "e20792156fd8330857f6bc6073a86a16752d36211437578cf7c53b1d44ed19b0",
+  "size": 281972,
+  "thae_plain_len": 281972
+ },
+ "res/ArgonAssets/Chams/ObsidianKintsugi24K.png": {
+  "sha256": "c30894cdfd3a0addc289ea9a672e33ba77278aedcebfe793dfdc1bb0c88764dc",
+  "size": 291793,
+  "thae_plain_len": 291793
+ },
+ "res/ArgonAssets/Chams/OpalFirePlayOfColor.png": {
+  "sha256": "f636fe375a3939a0875440f5568e9224dfcff1191e17b7be803f7403b4a24d01",
+  "size": 517684,
+  "thae_plain_len": 517684
+ },
+ "res/ArgonAssets/Chams/PrintstreamIridescent.png": {
+  "sha256": "1d4cb293ef6ffafa7da7c9239010b03ed5ca70e5073ac2d5ddae3eeb449aaf6c",
+  "size": 476847,
+  "thae_plain_len": 476847
+ },
+ "res/ArgonAssets/Chams/QuantumSchrodingerWave.png": {
+  "sha256": "711f63b4d3a775e7a99cc1e089682ed82feea79c643ac5c95b6f2b349ea9a317",
+  "size": 410396,
+  "thae_plain_len": 410396
+ },
+ "res/ArgonAssets/Chams/RadioactiveUraniumCore.png": {
+  "sha256": "387746480956d49b2b8ea0b2b9f15f031c847a84bf05fc2a8368b0fcbfb5b752",
+  "size": 69918,
+  "thae_plain_len": 69918
+ },
+ "res/ArgonAssets/Chams/RoninCrimsonSilk.png": {
+  "sha256": "2a2c37899a5d2e1e63c51a1d5f3ac91adaa4fc3bb6c22a8fa8d11a42c37bdb50",
+  "size": 363716,
+  "thae_plain_len": 363716
+ },
+ "res/ArgonAssets/Chams/SakuraPetals.png": {
+  "sha256": "ac6c8a12991edc95a3ed0ded236d4d0ee6c738138ff6862589ebbba35a103266",
+  "size": 65356,
+  "thae_plain_len": 65356
+ },
+ "res/ArgonAssets/Chams/ScanlineCRT.png": {
+  "sha256": "6f0c92f6e70ac89fa73937b5e969dfcc38cf78f872e7f97d10e959a3494d6f12",
+  "size": 10565,
+  "thae_plain_len": 10565
+ },
+ "res/ArgonAssets/Chams/SharinganTomoeSeal.png": {
+  "sha256": "4aae69a4377056765de18c2303f5e701e628c1e37bd15597132f244e51c556d6",
+  "size": 440569,
+  "thae_plain_len": 440569
+ },
+ "res/ArgonAssets/Chams/ShatteredPrismIce.png": {
+  "sha256": "f64d7ffc35c78c367b0c5bc3f8e60cb7f35b6b3526994878e47293c2bc1eb86d",
+  "size": 111205,
+  "thae_plain_len": 111205
+ },
+ "res/ArgonAssets/Chams/SingularityVortex.png": {
+  "sha256": "582fa077d81a6185c791d113b1683563ce934b2a5443f66755c11dca5b0e5031",
+  "size": 618636,
+  "thae_plain_len": 618636
+ },
+ "res/ArgonAssets/Chams/SkeletonXRay.png": {
+  "sha256": "ead8f857cc4bfda84f21fb215ffdd27a866c73760c235d0d26a6a86c3e9ae86b",
+  "size": 61650,
+  "thae_plain_len": 61650
+ },
+ "res/ArgonAssets/Chams/SolarFlareCorona.png": {
+  "sha256": "ad2fa0946e00f962c18f78e573bfb61ef703f37c399d07c34174a3367024fc3b",
+  "size": 704873,
+  "thae_plain_len": 704873
+ },
+ "res/ArgonAssets/Chams/SoulReaverMist.png": {
+  "sha256": "8a14ab28c7d4b8ebb704046d12497e6f828991e01b575201ffcef7f1cebb2f60",
+  "size": 653750,
+  "thae_plain_len": 653750
+ },
+ "res/ArgonAssets/Chams/StarfieldAlpha.png": {
+  "sha256": "00788cdcb90bede59902ca4fe76d90bd4a99d86ba2f7512ff2d488efb4f8ac42",
+  "size": 91016,
+  "thae_plain_len": 91016
+ },
+ "res/ArgonAssets/Chams/SukunaMalevolentShrine.png": {
+  "sha256": "d8aebcc52ddbce0217b9d6b2c506a8d20a6b315f58d8a08f6917957ddba00d12",
+  "size": 488545,
+  "thae_plain_len": 488545
+ },
+ "res/ArgonAssets/Chams/SynthwaveRetrowaveGrid.png": {
+  "sha256": "867a1ab710a785de18e0152eb756f92e4005382a45b3dd1d022d82b512531985",
+  "size": 65254,
+  "thae_plain_len": 65254
+ },
+ "res/ArgonAssets/Chams/TempestPlasmaArcs.png": {
+  "sha256": "d2d2383ded18a25fcd68afa5155af927b540ca3bf1429c353e85d2498ef6e7c3",
+  "size": 166345,
+  "thae_plain_len": 166345
+ },
+ "res/ArgonAssets/Chams/TitaniumHeatBlue.png": {
+  "sha256": "50b042e16f98a48a2792801af79a65e4338fe7fe988973cf7cb8b02b8623a703",
+  "size": 290569,
+  "thae_plain_len": 290569
+ },
+ "res/ArgonAssets/Chams/ValorantAraxysBioplate.png": {
+  "sha256": "8fff9013ba7f9ebf3136b343313376963d59b9f082a9e1a92d120ec00f35c1e9",
+  "size": 691838,
+  "thae_plain_len": 691838
+ },
+ "res/ArgonAssets/Chams/ValorantKuronamiWater.png": {
+  "sha256": "ed7f6a16bda2de2304bc5bfdfb262a238c90eed92a72fbe420b0b866d0052ac6",
+  "size": 746497,
+  "thae_plain_len": 746497
+ },
+ "res/ArgonAssets/Chams/ValorantOniDemonMask.png": {
+  "sha256": "414277ed7a8f4c55b3ee715e7f7a69669cb76652b501391709f7070dd797a1b2",
+  "size": 703000,
+  "thae_plain_len": 703000
+ },
+ "res/ArgonAssets/Chams/ValorantPreludeChaos.png": {
+  "sha256": "e16b058cc71ffdaa98ded23354b4cb76a2a7675c937c41413f5493f96da1ab5b",
+  "size": 634963,
+  "thae_plain_len": 634963
+ },
+ "res/ArgonAssets/Chams/ValorantSpectrumWave.png": {
+  "sha256": "6c36e53c1a352570e27b8a507e2881ce5141f6b82796c3ef200742837f408091",
+  "size": 475957,
+  "thae_plain_len": 475957
+ },
+ "res/ArgonAssets/Chams/VantablackEclipseCorona.png": {
+  "sha256": "7313b82039a0bf2cc6d27203fd8f1ff29beeac367696d5317a5ef959cd083b19",
+  "size": 91433,
+  "thae_plain_len": 91433
+ },
+ "res/ArgonAssets/Chams/WeatherRainStreak.png": {
+  "sha256": "c497001bc335c3a3385bf5ec21fb466d5d6053dcd3499cb49c8775aeba7840a7",
+  "size": 3485,
+  "thae_plain_len": 3485
+ },
+ "res/ArgonAssets/Chams/WildLotusBotanical.png": {
+  "sha256": "dd395c79144c1d136f158f2c50e5dea288e4210ab7ae47736153d9820e8294eb",
+  "size": 690728,
+  "thae_plain_len": 690728
+ },
+ "res/ArgonAssets/Icons/aim.png": {
+  "sha256": "f24dd3ce0eb52809cdbf92e1bf355c7410db137901632b5e1b464345a8179b97",
+  "size": 505,
+  "thae_plain_len": 505
+ },
+ "res/ArgonAssets/Icons/audio.png": {
+  "sha256": "7f36649e741ea72fb701c854769066c6c723a39a2faacd6eedda56324bd07d51",
+  "size": 389,
+  "thae_plain_len": 389
+ },
+ "res/ArgonAssets/Icons/bolt.png": {
+  "sha256": "1d538657fa5d253f2bde63d3051d9f41311cc3ea53c99cf3f74ae1d254a62c8c",
+  "size": 473,
+  "thae_plain_len": 473
+ },
+ "res/ArgonAssets/Icons/camera.png": {
+  "sha256": "6c8cb26ecc5c50f3bfd3c008b76bcc1b845084757598786164575595228ebabb",
+  "size": 397,
+  "thae_plain_len": 397
+ },
+ "res/ArgonAssets/Icons/check.png": {
+  "sha256": "dbecf3dddf291795d2df37f680292c3568e4a12c57c1dad7ad425b3d7ec22519",
+  "size": 457,
+  "thae_plain_len": 457
+ },
+ "res/ArgonAssets/Icons/cloud.png": {
+  "sha256": "e0104e93e91184328da33915f0fe89fc02c1176a25e7cc865265d6c874128f85",
+  "size": 466,
+  "thae_plain_len": 466
+ },
+ "res/ArgonAssets/Icons/crown.png": {
+  "sha256": "5a658b3d71bc3fdc6c92e66d919474c96195a4d6f2dcdebcf4b6281704bfc619",
+  "size": 529,
+  "thae_plain_len": 529
+ },
+ "res/ArgonAssets/Icons/eye.png": {
+  "sha256": "c326749920313f260e069c9ba390bf6da69430070ace31413f1abefb5ff30c0b",
+  "size": 508,
+  "thae_plain_len": 508
+ },
+ "res/ArgonAssets/Icons/flame.png": {
+  "sha256": "36472ad353eaff8dbd88dbf70c8778a08dec13a80148ae5b87c23ccdba0516a5",
+  "size": 515,
+  "thae_plain_len": 515
+ },
+ "res/ArgonAssets/Icons/folder.png": {
+  "sha256": "e18705535f1b582285fff9747ec90854af4d6c1bfd3290691be3b543bededd56",
+  "size": 304,
+  "thae_plain_len": 304
+ },
+ "res/ArgonAssets/Icons/gauge.png": {
+  "sha256": "0800b58fe34f6ed59b536852ab7b33ed8b1c5f080e4ba909d024374599e564e9",
+  "size": 445,
+  "thae_plain_len": 445
+ },
+ "res/ArgonAssets/Icons/gem.png": {
+  "sha256": "71e24dfc3940a7f17f85ef395705d3a60968e20170c5e06124894c3355625231",
+  "size": 553,
+  "thae_plain_len": 553
+ },
+ "res/ArgonAssets/Icons/globe.png": {
+  "sha256": "6de83db545ec75ef3d17d794d82861e80fa738081fde673fc5aa1ed38825e6a5",
+  "size": 613,
+  "thae_plain_len": 613
+ },
+ "res/ArgonAssets/Icons/hand.png": {
+  "sha256": "1e7249cd524575e65d1fdc205d916c02c6cda9bd8cf603cc221b3bb536dd5927",
+  "size": 495,
+  "thae_plain_len": 495
+ },
+ "res/ArgonAssets/Icons/info.png": {
+  "sha256": "d6cd7409ada2a761bbe741c231cabe7c2ae867d32a0efbbf6ab9b1598147e975",
+  "size": 456,
+  "thae_plain_len": 456
+ },
+ "res/ArgonAssets/Icons/layers.png": {
+  "sha256": "55ba78309e43619a5cbd153d63135bff992e0bb78fdbe6f31f6e28e26db08551",
+  "size": 565,
+  "thae_plain_len": 565
+ },
+ "res/ArgonAssets/Icons/lockopen.png": {
+  "sha256": "31c90465090c2f4fe5029f89a48126790061e29dea0e060cd836e7e311bfd1af",
+  "size": 322,
+  "thae_plain_len": 322
+ },
+ "res/ArgonAssets/Icons/move.png": {
+  "sha256": "a3e982c9f2874492c70b11cd0fe18bd99aabd844c3b399810c75e04e1c667104",
+  "size": 311,
+  "thae_plain_len": 311
+ },
+ "res/ArgonAssets/Icons/palette.png": {
+  "sha256": "0088d24b4ed07bc2aac1b8cf4251e44d7e87a2833d2271ea261211238bfdb620",
+  "size": 500,
+  "thae_plain_len": 500
+ },
+ "res/ArgonAssets/Icons/pulse.png": {
+  "sha256": "12b70ced9f92f6b9a8b08738c8e174d4392937b89e8388471c840a7995e943ae",
+  "size": 541,
+  "thae_plain_len": 541
+ },
+ "res/ArgonAssets/Icons/radar.png": {
+  "sha256": "a3685f69b71dcd4501b472f8a13f857b59d709df4f26c24c82304efdd941ef9b",
+  "size": 509,
+  "thae_plain_len": 509
+ },
+ "res/ArgonAssets/Icons/rewind.png": {
+  "sha256": "34216b14bbab01e2724fadda3d36d450629b11f02bc7c0b2ec21e9c29fd1d447",
+  "size": 456,
+  "thae_plain_len": 456
+ },
+ "res/ArgonAssets/Icons/scan.png": {
+  "sha256": "27ed3e4dd5000e8ecc75e6c1807300507e9883e2c3df07362ca91ef71b76ffe4",
+  "size": 243,
+  "thae_plain_len": 243
+ },
+ "res/ArgonAssets/Icons/search.png": {
+  "sha256": "9988ad6bcbc49eda23ea4802e9c0888726b0bb0ae7712a6ee6c8ae8f6a2deb9b",
+  "size": 437,
+  "thae_plain_len": 437
+ },
+ "res/ArgonAssets/Icons/share.png": {
+  "sha256": "dac5ca86fd8e248169e7c37c2e25b6064280c1fb11fff4460937b933c12897ee",
+  "size": 493,
+  "thae_plain_len": 493
+ },
+ "res/ArgonAssets/Icons/shield.png": {
+  "sha256": "2e39b3b64f4256ccea95d40eacb64478c3da3c5e3b4da0cce453ee9c9fdf67fa",
+  "size": 403,
+  "thae_plain_len": 403
+ },
+ "res/ArgonAssets/Icons/silent.png": {
+  "sha256": "994da04f5c19a0f8874c0822d85dc9d28b5833023e40fc7362591fed84a64977",
+  "size": 584,
+  "thae_plain_len": 584
+ },
+ "res/ArgonAssets/Icons/skull.png": {
+  "sha256": "6c26e5accef7c7faea32c1b445adbafac46487b615c2c1af987c6992c3da0fbf",
+  "size": 588,
+  "thae_plain_len": 588
+ },
+ "res/ArgonAssets/Icons/sliders.png": {
+  "sha256": "75fdd6f081ec479c5d7861796894a839b68fb8c4b6edd22d51b3d94942218afe",
+  "size": 333,
+  "thae_plain_len": 333
+ },
+ "res/ArgonAssets/Icons/spark.png": {
+  "sha256": "11bc52017bebdf07a68d03632451829e93fe0e61e7071719e7ed2c9e0d629c71",
+  "size": 531,
+  "thae_plain_len": 531
+ },
+ "res/ArgonAssets/Icons/sun.png": {
+  "sha256": "419d9425722fb7a42051a54f3d79f3af1ca0fedc9b645181468b11309300c964",
+  "size": 411,
+  "thae_plain_len": 411
+ },
+ "res/ArgonAssets/Icons/sword.png": {
+  "sha256": "70e128dbf6afa56aa930a16ab2e9c036675e9a6e73b87faac03d0072dc50848c",
+  "size": 469,
+  "thae_plain_len": 469
+ },
+ "res/ArgonAssets/Icons/tag.png": {
+  "sha256": "e72d24f01e9d813bc77ebc00517a38241a3456ae1144ce803d74727a93ee82e8",
+  "size": 259,
+  "thae_plain_len": 259
+ },
+ "res/ArgonAssets/Icons/target.png": {
+  "sha256": "994da04f5c19a0f8874c0822d85dc9d28b5833023e40fc7362591fed84a64977",
+  "size": 584,
+  "thae_plain_len": 584
+ },
+ "res/ArgonAssets/Icons/terminal.png": {
+  "sha256": "1f621aa983d4070572f769bcecb905c2348faed82d694a7b16505ecae1777030",
+  "size": 266,
+  "thae_plain_len": 266
+ },
+ "res/ArgonAssets/Icons/user.png": {
+  "sha256": "6db0941b01b3f0f7c36db4fcdbefe9cebf9640d2b99e249fa860dcc2317b9d16",
+  "size": 379,
+  "thae_plain_len": 379
+ },
+ "res/ArgonAssets/Icons/wall.png": {
+  "sha256": "83cf052731100297872c5aa22c36efb28b27461860323e1675d50d6cf258dd39",
+  "size": 242,
+  "thae_plain_len": 242
+ },
+ "res/ArgonAssets/Icons/warn.png": {
+  "sha256": "10e48a29d8e9f8ec9f89a3c0b4453a52340227ecd939e9ef7e1f9d1f7f8acb73",
+  "size": 452,
+  "thae_plain_len": 452
+ },
+ "res/ArgonAssets/Icons/wind.png": {
+  "sha256": "f70d5cca9d9279e34265b675f1fdd9aad31406bb7b396a633a3a427170182949",
+  "size": 390,
+  "thae_plain_len": 390
+ },
+ "res/ArgonAssets/Logos/01_ArchitecturalBlade.png": {
+  "sha256": "6198390953dbe2bad6a15327b47054d8c4b709410d9cb3f78931a6c7041691c1",
+  "size": 39248,
+  "thae_plain_len": 39248
+ },
+ "res/ArgonAssets/Logos/02_EsportsCrest.png": {
+  "sha256": "53e18ed3a50ade5a4810b54c9a8bd3cc887e787972c8b94834a489f8c69db0a6",
+  "size": 50049,
+  "thae_plain_len": 50049
+ },
+ "res/ArgonAssets/Logos/03_ValorantShard.png": {
+  "sha256": "16345aa0419ef1a656a76346940929085bd01dab77d4eaf9c23ae8f8fe541761",
+  "size": 18174,
+  "thae_plain_len": 18174
+ },
+ "res/ArgonAssets/Logos/04_RoninBloodMoon.png": {
+  "sha256": "14277808852f8185bd8a132e33c88a7a11302673eb8a57a25faea92078896585",
+  "size": 47351,
+  "thae_plain_len": 47351
+ },
+ "res/ArgonAssets/Logos/05_NobleAtom18.png": {
+  "sha256": "18bed61f2ad9d855a4ecf98df1accf36bae50ef63d0da882a5f5744189d50448",
+  "size": 40845,
+  "thae_plain_len": 40845
+ },
+ "res/ArgonAssets/Logos/06_LiquidChromeY2K.png": {
+  "sha256": "49283fa06668d56278c425f9027eace00fbaaba6829ca96c2962b30cb615517b",
+  "size": 119269,
+  "thae_plain_len": 119269
+ },
+ "res/ArgonAssets/Logos/07_ImpossiblePenrose.png": {
+  "sha256": "15729d3defeaf347724bf2ed6b023e3f2ca244725e1c74fa847de3c6e4eaac3e",
+  "size": 19723,
+  "thae_plain_len": 19723
+ },
+ "res/ArgonAssets/Logos/08_ImperialGoldCrown.png": {
+  "sha256": "3f23b3cbd9e228dacfc8b644297b4f95726249e1cc7640a078c71e89f242a439",
+  "size": 67145,
+  "thae_plain_len": 67145
+ },
+ "res/ArgonAssets/Logos/09_CyberGlitchRGB.png": {
+  "sha256": "88ab9f7ec8b7a9c7f1dda6e51745d8a4b27b75652b1a997b01039b451fe270eb",
+  "size": 33988,
+  "thae_plain_len": 33988
+ },
+ "res/ArgonAssets/Logos/10_GargantuaEclipse.png": {
+  "sha256": "fd947bdcc1695142e068ce36b5e6961bb0e20392b28c7ba3c36e9b62060e969b",
+  "size": 48487,
+  "thae_plain_len": 48487
+ },
+ "res/ArgonAssets/Logos/11_DeadeyeReticle.png": {
+  "sha256": "684ac987e0121019f23b2d5eef0a23bee5f61575423392857f679ad5b2fff79e",
+  "size": 30120,
+  "thae_plain_len": 30120
+ },
+ "res/ArgonAssets/Logos/12_ShinobiCrimsonCloud.png": {
+  "sha256": "78604bd2b3d06bf16e17146bd4fc6430495f307a49ce101686f55c118ab43440",
+  "size": 32071,
+  "thae_plain_len": 32071
+ },
+ "res/ArgonAssets/Logos/13_SynthwaveOutrun.png": {
+  "sha256": "3060d341f67a546ccb6f7ad4baac9f32a0b883cc27e6f94b1c517043751cf4c6",
+  "size": 27340,
+  "thae_plain_len": 27340
+ },
+ "res/ArgonAssets/Logos/14_DiamondPrismVVS.png": {
+  "sha256": "e17548713b0783e568e7006b24bc3e8a80c8752e5772f77c555559fdffe16c75",
+  "size": 32313,
+  "thae_plain_len": 32313
+ },
+ "res/ArgonAssets/Logos/15_ViperBiohazard.png": {
+  "sha256": "f1f2eb4ffacc72bf138d3a889e4e1ca454259e25bcef9dc5b92f3b18105d6c57",
+  "size": 28738,
+  "thae_plain_len": 28738
+ },
+ "res/ArgonAssets/Logos/16_MechaValkyrie.png": {
+  "sha256": "368819d16f667177f8f24711b5cedf53dd70202261082efa6e0ceb0875f62ad4",
+  "size": 16624,
+  "thae_plain_len": 16624
+ },
+ "res/ArgonAssets/Logos/17_ArcaneElderSigil.png": {
+  "sha256": "7ca891ba220756bef2a9ef435f36602d87211738d65f35704d01d40b119db2fb",
+  "size": 53794,
+  "thae_plain_len": 53794
+ },
+ "res/ArgonAssets/Logos/18_StealthPhantomWing.png": {
+  "sha256": "e832474fb180beb7eee6a1feb51f31e8c26f44f63078a3c77fa82029773a43b2",
+  "size": 35173,
+  "thae_plain_len": 35173
+ },
+ "res/ArgonAssets/Logos/19_DamascusKintsugi.png": {
+  "sha256": "8fc44aee1150c3e787aa29b68d113bdc7bce987803e7739a43e0b62516c76ef9",
+  "size": 74444,
+  "thae_plain_len": 74444
+ },
+ "res/ArgonAssets/Logos/20_ArcadeNeon16Bit.png": {
+  "sha256": "a3b5bbd9ce9b7465bd62381e746efd805048acba2b8940e35356432bb226c2d0",
+  "size": 11304,
+  "thae_plain_len": 11304
+ },
+ "res/ArgonAssets/Skyboxes/AmberSunset_bk.png": {
+  "sha256": "e0666a555ece8bce852f44d96117d49b6a437addf3009ee26b6149d811df13f8",
+  "size": 463019,
+  "thae_plain_len": 463019
+ },
+ "res/ArgonAssets/Skyboxes/AmberSunset_dn.png": {
+  "sha256": "22e29e83c809a1feabaf8a8e1e086cc1f1bf78ef222b13c38c8b028f429c4817",
+  "size": 144635,
+  "thae_plain_len": 144635
+ },
+ "res/ArgonAssets/Skyboxes/AmberSunset_ft.png": {
+  "sha256": "eee9ec3a2da2060968b675d68046d750d0011f32761f130b044e0d97d281f72e",
+  "size": 489552,
+  "thae_plain_len": 489552
+ },
+ "res/ArgonAssets/Skyboxes/AmberSunset_lf.png": {
+  "sha256": "7f47607b3b8db75f9345fd8d5c2cb034efbc3de412695fb9079088e4af25ef5d",
+  "size": 486002,
+  "thae_plain_len": 486002
+ },
+ "res/ArgonAssets/Skyboxes/AmberSunset_rt.png": {
+  "sha256": "c27448bc279cd69fc0497b2e6aa8217e461a0a427e5b7524f442c32d27b52fa5",
+  "size": 455264,
+  "thae_plain_len": 455264
+ },
+ "res/ArgonAssets/Skyboxes/AmberSunset_up.png": {
+  "sha256": "c747d53bb60d941fe046d53cfa5bf8382ee73c14f5658f2386fd66fd44544ee8",
+  "size": 863115,
+  "thae_plain_len": 863115
+ },
+ "res/ArgonAssets/Skyboxes/Aurora_bk.png": {
+  "sha256": "3d025ae65eda32b2adf3cf94402d3159870578aac7417de55c6ff32c155c7469",
+  "size": 362055,
+  "thae_plain_len": 362055
+ },
+ "res/ArgonAssets/Skyboxes/Aurora_dn.png": {
+  "sha256": "bbf8750d0d1c42edc4b84b01a9895feff5fa33ffd825284547b39c393c4ed788",
+  "size": 152224,
+  "thae_plain_len": 152224
+ },
+ "res/ArgonAssets/Skyboxes/Aurora_ft.png": {
+  "sha256": "6f15c78aecec89c2ab3c9011f82e505dffa4d462918bf8e3c3afb2cc37b7c96e",
+  "size": 351744,
+  "thae_plain_len": 351744
+ },
+ "res/ArgonAssets/Skyboxes/Aurora_lf.png": {
+  "sha256": "924795004fc2e51caff7558890baa5d6b7f57e2df489dfc28dd10b01ff6bceea",
+  "size": 366889,
+  "thae_plain_len": 366889
+ },
+ "res/ArgonAssets/Skyboxes/Aurora_rt.png": {
+  "sha256": "19b324b5e63eb8765c29d7ac668b25de0ca93011eedbb9a259a6801443782f21",
+  "size": 425134,
+  "thae_plain_len": 425134
+ },
+ "res/ArgonAssets/Skyboxes/Aurora_up.png": {
+  "sha256": "ac70c485ebc8c340ff4d984c852551035a65b5cf56afd772da97467c9dd7d927",
+  "size": 523419,
+  "thae_plain_len": 523419
+ },
+ "res/ArgonAssets/Skyboxes/AzureClear_bk.png": {
+  "sha256": "e9ed04ca54098cc9468e14a271345c7691704981db95783d41469a1e7c448af7",
+  "size": 991817,
+  "thae_plain_len": 991817
+ },
+ "res/ArgonAssets/Skyboxes/AzureClear_dn.png": {
+  "sha256": "b74183e15a5a8668d5ab9eb0f30b8b88714639e25462371136e284abf6764088",
+  "size": 310354,
+  "thae_plain_len": 310354
+ },
+ "res/ArgonAssets/Skyboxes/AzureClear_ft.png": {
+  "sha256": "86d883912c75df674e651e0babd3f191001782d3be109b2c0152d952e2b29810",
+  "size": 1130175,
+  "thae_plain_len": 1130175
+ },
+ "res/ArgonAssets/Skyboxes/AzureClear_lf.png": {
+  "sha256": "03b047828ec489688798ed78bcc041f6ae2a9e69c177de31ac47719b3bfcfa4d",
+  "size": 1062642,
+  "thae_plain_len": 1062642
+ },
+ "res/ArgonAssets/Skyboxes/AzureClear_rt.png": {
+  "sha256": "504c70884eb90832660166c167488f872e5d94d1c3604f145a8558c9b33d290c",
+  "size": 1009903,
+  "thae_plain_len": 1009903
+ },
+ "res/ArgonAssets/Skyboxes/AzureClear_up.png": {
+  "sha256": "7e785cfec1724deba5ae2262da28ca9659c2854e9f7288826c4783abdc2b5d1f",
+  "size": 872007,
+  "thae_plain_len": 872007
+ },
+ "res/ArgonAssets/Skyboxes/ChillPink_bk.png": {
+  "sha256": "45f404aa3836d28251ca7ce02c171bd18cf1152974fcf9eac26ac80cc41758f0",
+  "size": 692934,
+  "thae_plain_len": 692934
+ },
+ "res/ArgonAssets/Skyboxes/ChillPink_dn.png": {
+  "sha256": "16f0786071512f7f6434d34990ee76d8ba3866f4a215fbea2d9a0b3bc78c12ef",
+  "size": 551210,
+  "thae_plain_len": 551210
+ },
+ "res/ArgonAssets/Skyboxes/ChillPink_ft.png": {
+  "sha256": "c002ec12bdc2fc5150f4113395c240d7b2c03310f8cad83c50ee62d9d7133d12",
+  "size": 754482,
+  "thae_plain_len": 754482
+ },
+ "res/ArgonAssets/Skyboxes/ChillPink_lf.png": {
+  "sha256": "bcf3ec0e0702447b5c60c6b70aec23cbf6b1c6cca4973351ddf2db8e3d8119ee",
+  "size": 793600,
+  "thae_plain_len": 793600
+ },
+ "res/ArgonAssets/Skyboxes/ChillPink_rt.png": {
+  "sha256": "24aee646408410ed19c5d9b640ad141bebfef9480c0c3343548b500976f21559",
+  "size": 799220,
+  "thae_plain_len": 799220
+ },
+ "res/ArgonAssets/Skyboxes/ChillPink_up.png": {
+  "sha256": "ecb4771f53bd0afe794001b72efdc94a4c0871972df08180d35ae08d9ebc29ed",
+  "size": 856865,
+  "thae_plain_len": 856865
+ },
+ "res/ArgonAssets/Skyboxes/CrimsonRed_bk.png": {
+  "sha256": "4c018baab8bdae74cd6417e3a01fffb9cfd94a21234ad8b77bfb012027559635",
+  "size": 830693,
+  "thae_plain_len": 830693
+ },
+ "res/ArgonAssets/Skyboxes/CrimsonRed_dn.png": {
+  "sha256": "6bdbc22624862cc3d27dc8a5f0c5b855c405b1f1304b2d097e84e866127989a2",
+  "size": 657289,
+  "thae_plain_len": 657289
+ },
+ "res/ArgonAssets/Skyboxes/CrimsonRed_ft.png": {
+  "sha256": "60d1eae614f36b7b94d35a336e15400cd7a72968bd945cc306091353bb5f5ac0",
+  "size": 655114,
+  "thae_plain_len": 655114
+ },
+ "res/ArgonAssets/Skyboxes/CrimsonRed_lf.png": {
+  "sha256": "957425b52bf3d8009fd16fc69065c4cb4df10e7e8209d5cbb827d818c87ba474",
+  "size": 722902,
+  "thae_plain_len": 722902
+ },
+ "res/ArgonAssets/Skyboxes/CrimsonRed_rt.png": {
+  "sha256": "c284823a139befd404ed4f4955c0c08e9492f250a4429941d13c1703e7cb8a8c",
+  "size": 630632,
+  "thae_plain_len": 630632
+ },
+ "res/ArgonAssets/Skyboxes/CrimsonRed_up.png": {
+  "sha256": "b52b6b2c2c938e9e135c0b1ad7d4649509117cc1dd43fc63a13f50b30149872b",
+  "size": 412437,
+  "thae_plain_len": 412437
+ },
+ "res/ArgonAssets/Skyboxes/CyberCyan_bk.png": {
+  "sha256": "e628c76175d71292b7765d6e02f82a0029e89785e4d433e89bdd54de8acebafb",
+  "size": 975113,
+  "thae_plain_len": 975113
+ },
+ "res/ArgonAssets/Skyboxes/CyberCyan_dn.png": {
+  "sha256": "3f11928a8bb217b6b9a74ae0932047d7859b00a65dc7d9e1a34a2dded617dcdf",
+  "size": 949666,
+  "thae_plain_len": 949666
+ },
+ "res/ArgonAssets/Skyboxes/CyberCyan_ft.png": {
+  "sha256": "ecd8e606a4f48259a371ba550da1fbbb6d2f7378d3e4a7311a01926f8ca9d78b",
+  "size": 894750,
+  "thae_plain_len": 894750
+ },
+ "res/ArgonAssets/Skyboxes/CyberCyan_lf.png": {
+  "sha256": "86232a72b71e648c90f4f2d0db6b669552e3cbf5d96b5351cdb7bb969a87006f",
+  "size": 1010076,
+  "thae_plain_len": 1010076
+ },
+ "res/ArgonAssets/Skyboxes/CyberCyan_rt.png": {
+  "sha256": "607af891c8473c9b19003595fb15861f6306737695f72a21f7132275469a2dde",
+  "size": 929353,
+  "thae_plain_len": 929353
+ },
+ "res/ArgonAssets/Skyboxes/CyberCyan_up.png": {
+  "sha256": "d33dc1bb962739a5c4cf7c40b3ced7f19200430421c8615d257627e65530186c",
+  "size": 1019052,
+  "thae_plain_len": 1019052
+ },
+ "res/ArgonAssets/Skyboxes/DeepBlue_bk.png": {
+  "sha256": "ac9998c2106a9e6990407825b17bdfb41477f492b111041b800da22706f162a0",
+  "size": 629748,
+  "thae_plain_len": 629748
+ },
+ "res/ArgonAssets/Skyboxes/DeepBlue_dn.png": {
+  "sha256": "daa35eb9275899f3c77afb0c0e5e74ac9c61dfdfe34162b98e9e5f94786a943f",
+  "size": 585558,
+  "thae_plain_len": 585558
+ },
+ "res/ArgonAssets/Skyboxes/DeepBlue_ft.png": {
+  "sha256": "36ea1bc9e8c93962c4f708b4cd6b4cbc920aa65eea273bc6d7f6038db368e89d",
+  "size": 676869,
+  "thae_plain_len": 676869
+ },
+ "res/ArgonAssets/Skyboxes/DeepBlue_lf.png": {
+  "sha256": "fdaa991e89a0f9abc15d1be2ddc7b8512130911dbd0dff85246ce69684d0c298",
+  "size": 729123,
+  "thae_plain_len": 729123
+ },
+ "res/ArgonAssets/Skyboxes/DeepBlue_rt.png": {
+  "sha256": "7e2419140d0a6ba64fec65f74930ddf5ac8493e85141c9841cbfa5e75f5eb516",
+  "size": 620431,
+  "thae_plain_len": 620431
+ },
+ "res/ArgonAssets/Skyboxes/DeepBlue_up.png": {
+  "sha256": "71881f7da71c8e4e8ca800bfb0b4dd105e63a6050f843e969f0ccf86590960e7",
+  "size": 774371,
+  "thae_plain_len": 774371
+ },
+ "res/ArgonAssets/Skyboxes/Goodnight_bk.png": {
+  "sha256": "dec5170464fd6e390b5e356d921f1ad2798372ec92fa97fb767893cc358724f9",
+  "size": 1465368,
+  "thae_plain_len": 1465368
+ },
+ "res/ArgonAssets/Skyboxes/Goodnight_dn.png": {
+  "sha256": "68199c421b6a546377eae169bf1bfc4670c552ec3a0ddeebf3b9a3da4c8cb3cb",
+  "size": 945288,
+  "thae_plain_len": 945288
+ },
+ "res/ArgonAssets/Skyboxes/Goodnight_ft.png": {
+  "sha256": "ec4f3498f6919cdf9c55d7d731b5de3a7adf8d5ef7ae5edfec673c64e6999d11",
+  "size": 941002,
+  "thae_plain_len": 941002
+ },
+ "res/ArgonAssets/Skyboxes/Goodnight_lf.png": {
+  "sha256": "9e5690b5ee201c93b149a54567a1c46d13ed9982f73399443a679a3c6496013b",
+  "size": 1044663,
+  "thae_plain_len": 1044663
+ },
+ "res/ArgonAssets/Skyboxes/Goodnight_rt.png": {
+  "sha256": "aaf1f680669cb4579e0702ca69a5d60b51a7386181973f9ff3f3b9d0929dc695",
+  "size": 1030854,
+  "thae_plain_len": 1030854
+ },
+ "res/ArgonAssets/Skyboxes/Goodnight_up.png": {
+  "sha256": "c5ed0e749201a8b06c48b9ecffdb92307a6327887251cc06d83d4a804062c9d1",
+  "size": 980185,
+  "thae_plain_len": 980185
+ },
+ "res/ArgonAssets/Skyboxes/Hades_bk.png": {
+  "sha256": "8ca8878611f409c206b03dd0f32f5c611feb89c9ba55bd055e01ddb1b1e6cb82",
+  "size": 565762,
+  "thae_plain_len": 565762
+ },
+ "res/ArgonAssets/Skyboxes/Hades_dn.png": {
+  "sha256": "726d0eac95c7a6f097ae3f6bd25bbb41f1c4fde677e756aa202bb1f426e35d5b",
+  "size": 684662,
+  "thae_plain_len": 684662
+ },
+ "res/ArgonAssets/Skyboxes/Hades_ft.png": {
+  "sha256": "d115a23cff932aff42972d4bec8a237c3e0ea485445cce99875fda9d15c50f16",
+  "size": 556486,
+  "thae_plain_len": 556486
+ },
+ "res/ArgonAssets/Skyboxes/Hades_lf.png": {
+  "sha256": "9210bf7038386a7347ce1bdc9f551b3d38f7de5caaf2dd7a1bae10a10c1df0fa",
+  "size": 569199,
+  "thae_plain_len": 569199
+ },
+ "res/ArgonAssets/Skyboxes/Hades_rt.png": {
+  "sha256": "b1f2038deac1392264fd2cbb23c33c24377396b6ec685fa2ee29060625edad63",
+  "size": 913744,
+  "thae_plain_len": 913744
+ },
+ "res/ArgonAssets/Skyboxes/Hades_up.png": {
+  "sha256": "8db7ef58b23533dd6f4134f4a3601e824ae94a407d298b7924dcfd82c49e1f2f",
+  "size": 245882,
+  "thae_plain_len": 245882
+ },
+ "res/ArgonAssets/Skyboxes/Moonlight_bk.png": {
+  "sha256": "4b6201a31550a59b1c019e3069cedbef9900d5a6ec43def8d8d2c82f14096d76",
+  "size": 1149631,
+  "thae_plain_len": 1149631
+ },
+ "res/ArgonAssets/Skyboxes/Moonlight_dn.png": {
+  "sha256": "8514900f9ab9cb6b9d318f63cb00f73c4d4cd480334813f19d855c15cc3203e8",
+  "size": 61258,
+  "thae_plain_len": 61258
+ },
+ "res/ArgonAssets/Skyboxes/Moonlight_ft.png": {
+  "sha256": "f311a43df23608e8907042cce85e350253bb0da551b10636a0ae7aceeb8e86c7",
+  "size": 1051079,
+  "thae_plain_len": 1051079
+ },
+ "res/ArgonAssets/Skyboxes/Moonlight_lf.png": {
+  "sha256": "939728c9e9506f8e784432fbcac3bdd7a0bc64944cd112f9a2e213c01c858f0a",
+  "size": 1109690,
+  "thae_plain_len": 1109690
+ },
+ "res/ArgonAssets/Skyboxes/Moonlight_rt.png": {
+  "sha256": "dbc5e62fbe5b0fac99b94de31e755cd97fa7663bde339e6d60e5403be6fd73e4",
+  "size": 1126645,
+  "thae_plain_len": 1126645
+ },
+ "res/ArgonAssets/Skyboxes/Moonlight_up.png": {
+  "sha256": "ffe329c6841928c3ffba84dfd9f10fdc5d8b91c1b6e21d9f3774bb65c72506a8",
+  "size": 1420749,
+  "thae_plain_len": 1420749
+ },
+ "res/ArgonAssets/Skyboxes/NeonSky2_bk.png": {
+  "sha256": "a464a2f3f82e688603495679da26c1988cc338d9733a605d7465a0dd58a5f3b8",
+  "size": 569696,
+  "thae_plain_len": 569696
+ },
+ "res/ArgonAssets/Skyboxes/NeonSky2_dn.png": {
+  "sha256": "1d63ac2ed3de0209a02a1aa43978014e257799b70ff00ce021138e44505888b4",
+  "size": 184956,
+  "thae_plain_len": 184956
+ },
+ "res/ArgonAssets/Skyboxes/NeonSky2_ft.png": {
+  "sha256": "7b9a36a131e9822bcba82c18ef74f0af7093ffa4a06579f3a5da38a581be5500",
+  "size": 483535,
+  "thae_plain_len": 483535
+ },
+ "res/ArgonAssets/Skyboxes/NeonSky2_lf.png": {
+  "sha256": "49f9bfb9a1bb0e554a3f6e5db41d3fa2d5cfc6bd31fd9edef1d07db5c0919611",
+  "size": 542945,
+  "thae_plain_len": 542945
+ },
+ "res/ArgonAssets/Skyboxes/NeonSky2_rt.png": {
+  "sha256": "db80630a7bb514a18a36c3caefa401e7878cd368e88335511a276e03c00e3158",
+  "size": 455149,
+  "thae_plain_len": 455149
+ },
+ "res/ArgonAssets/Skyboxes/NeonSky2_up.png": {
+  "sha256": "41fea4b7c9b49fc5489e134bc4b1522b85ecd9955af35152a979726f5d875408",
+  "size": 789475,
+  "thae_plain_len": 789475
+ },
+ "res/ArgonAssets/Skyboxes/NeonSky_bk.png": {
+  "sha256": "3ebbfd1ee9ff0a92c51c12753b584cca40570d2745867ad4503ed5f4678b1d9f",
+  "size": 731989,
+  "thae_plain_len": 731989
+ },
+ "res/ArgonAssets/Skyboxes/NeonSky_dn.png": {
+  "sha256": "d5c6d85eecad1a1016ce6533bdc297dad87e1e9bdcb6989f62e69176567dc739",
+  "size": 628550,
+  "thae_plain_len": 628550
+ },
+ "res/ArgonAssets/Skyboxes/NeonSky_ft.png": {
+  "sha256": "6887f0e70aa4d74a51ac62650bd7c1f10341f847dd9ad1f669024bb453f68d7b",
+  "size": 753114,
+  "thae_plain_len": 753114
+ },
+ "res/ArgonAssets/Skyboxes/NeonSky_lf.png": {
+  "sha256": "42d180bbb338a3e457bbf18cd60b3b33fc956bce898fd8eba5f4751a5ad533c8",
+  "size": 722718,
+  "thae_plain_len": 722718
+ },
+ "res/ArgonAssets/Skyboxes/NeonSky_rt.png": {
+  "sha256": "a8799276fcc8c473506ff795606734fb0590d634ca1e5e221e7d1a1c0839a4a7",
+  "size": 757268,
+  "thae_plain_len": 757268
+ },
+ "res/ArgonAssets/Skyboxes/NeonSky_up.png": {
+  "sha256": "18bfb57218cc9c6d443e87490148614acc5a7e87a5fda9316455e5917740a727",
+  "size": 888339,
+  "thae_plain_len": 888339
+ },
+ "res/ArgonAssets/Skyboxes/Pandora_bk.png": {
+  "sha256": "3580c180e5ea67519537e0ad4c193ebfb7337746b1642462716b4b4d0728455a",
+  "size": 744941,
+  "thae_plain_len": 744941
+ },
+ "res/ArgonAssets/Skyboxes/Pandora_dn.png": {
+  "sha256": "1df3340b0346259a65761cd22b3760f5491a0d0120d10d51f0d7654d1e3a3266",
+  "size": 536677,
+  "thae_plain_len": 536677
+ },
+ "res/ArgonAssets/Skyboxes/Pandora_ft.png": {
+  "sha256": "0f9db29a39b99f55b31ac3aa08625044981a730955ab4082b9bf2c6080846cc1",
+  "size": 681873,
+  "thae_plain_len": 681873
+ },
+ "res/ArgonAssets/Skyboxes/Pandora_lf.png": {
+  "sha256": "56196b7936dfc6401c59236a70e9cefb625ee4c3f4227cbb4d4d2e72b8c41bd7",
+  "size": 854935,
+  "thae_plain_len": 854935
+ },
+ "res/ArgonAssets/Skyboxes/Pandora_rt.png": {
+  "sha256": "bca4f18ebb7339105fa636e76337508f603f737144d9226398c9abecb833c753",
+  "size": 907873,
+  "thae_plain_len": 907873
+ },
+ "res/ArgonAssets/Skyboxes/Pandora_up.png": {
+  "sha256": "07a0f6984df22502a55680c1090b41bcb666385ca5ffb0944e25bc7bf64f695f",
+  "size": 1020697,
+  "thae_plain_len": 1020697
+ },
+ "res/ArgonAssets/Skyboxes/PinkSunrise_bk.png": {
+  "sha256": "41bb3538945b35de91f81796039b23f76518e2b006a8f0e406dc2520eb5670fe",
+  "size": 886427,
+  "thae_plain_len": 886427
+ },
+ "res/ArgonAssets/Skyboxes/PinkSunrise_dn.png": {
+  "sha256": "c2821b1dc6e8a750661f1f31b738ad0d90b5c8bf4150e65e81a51ac098415a6c",
+  "size": 490847,
+  "thae_plain_len": 490847
+ },
+ "res/ArgonAssets/Skyboxes/PinkSunrise_ft.png": {
+  "sha256": "674018f3237263c5a6c6b0159dc951c254d960f9957a6adcb21eba21b0fc7c70",
+  "size": 1169869,
+  "thae_plain_len": 1169869
+ },
+ "res/ArgonAssets/Skyboxes/PinkSunrise_lf.png": {
+  "sha256": "f57ab291dc96d7f97718ab7e9d037791f8d9b85518f11c321dd64f4c8610991a",
+  "size": 1708288,
+  "thae_plain_len": 1708288
+ },
+ "res/ArgonAssets/Skyboxes/PinkSunrise_rt.png": {
+  "sha256": "0296310b15c727c9b3478936db669588aa2496186c03e509e4cc048b69ff77d7",
+  "size": 1371815,
+  "thae_plain_len": 1371815
+ },
+ "res/ArgonAssets/Skyboxes/PinkSunrise_up.png": {
+  "sha256": "08345226c8f330438bfad086c17253ec80157cfd17d963ca02d7ef1145e4a656",
+  "size": 3296699,
+  "thae_plain_len": 3296699
+ },
+ "res/ArgonAssets/Skyboxes/SakuraPink_bk.png": {
+  "sha256": "3473542fb589fd064493f01243b3a60059b331620d46a1852be3a0de22a725ca",
+  "size": 610810,
+  "thae_plain_len": 610810
+ },
+ "res/ArgonAssets/Skyboxes/SakuraPink_dn.png": {
+  "sha256": "f12433af48d74bfb045caa82b48fba06fd8993c2c561106539ae40974e7e8056",
+  "size": 829538,
+  "thae_plain_len": 829538
+ },
+ "res/ArgonAssets/Skyboxes/SakuraPink_ft.png": {
+  "sha256": "cbb3b95a6e255cd02b48a404c6d1db39ee1b68d04c26e3a5b8f80677a3eb7a29",
+  "size": 619302,
+  "thae_plain_len": 619302
+ },
+ "res/ArgonAssets/Skyboxes/SakuraPink_lf.png": {
+  "sha256": "611d2bc3012ae8061aa9f03c7692d0669d5e71da94f6d36b2978b56fd061ebf0",
+  "size": 611253,
+  "thae_plain_len": 611253
+ },
+ "res/ArgonAssets/Skyboxes/SakuraPink_rt.png": {
+  "sha256": "eda66c88a402a1983f206171b6306001dd2575f5eeb359d7d428c2e11256c1c9",
+  "size": 645635,
+  "thae_plain_len": 645635
+ },
+ "res/ArgonAssets/Skyboxes/SakuraPink_up.png": {
+  "sha256": "8dbafe01fdaa9d1f6a3209bd075e64c6b3b0c726f8dcb3a8817cf2e45b57e673",
+  "size": 929213,
+  "thae_plain_len": 929213
+ },
+ "res/ArgonAssets/Skyboxes/SpaceBlue_bk.png": {
+  "sha256": "8db57b2f60c73ddf869208e94649f0813b7b4bf9b35ec2d14ac4eddc9978783d",
+  "size": 1001396,
+  "thae_plain_len": 1001396
+ },
+ "res/ArgonAssets/Skyboxes/SpaceBlue_dn.png": {
+  "sha256": "8d70a56857c2cd896fcd8885df6f49250ebaa0178b8da1cba794c19864847c83",
+  "size": 907208,
+  "thae_plain_len": 907208
+ },
+ "res/ArgonAssets/Skyboxes/SpaceBlue_ft.png": {
+  "sha256": "4d17ee35445c644d98a50c1b8058fa3aa1ad16fd939c2ab7457485c8ebfed83e",
+  "size": 798955,
+  "thae_plain_len": 798955
+ },
+ "res/ArgonAssets/Skyboxes/SpaceBlue_lf.png": {
+  "sha256": "8e8310716984c12e1a5d1ab91e7d808c2cc69aa3264cf3ddd303cd088d1b5a9e",
+  "size": 1227495,
+  "thae_plain_len": 1227495
+ },
+ "res/ArgonAssets/Skyboxes/SpaceBlue_rt.png": {
+  "sha256": "001cc85b16cebcfe160fa8fc1121c44cb50011c2b551fd87d8617a00ce1ee2bb",
+  "size": 1101048,
+  "thae_plain_len": 1101048
+ },
+ "res/ArgonAssets/Skyboxes/SpaceBlue_up.png": {
+  "sha256": "30a104f8c918292d72455bd3af14f6d70895cb74b5b33e04ee5049ef3d78fc84",
+  "size": 929711,
+  "thae_plain_len": 929711
+ },
+ "res/ArgonAssets/Skyboxes/StarryNight_bk.png": {
+  "sha256": "fbcccbbf094cde03f074edf7429aa94c562b90add5c8a5961b794d5d897d185c",
+  "size": 375802,
+  "thae_plain_len": 375802
+ },
+ "res/ArgonAssets/Skyboxes/StarryNight_dn.png": {
+  "sha256": "e2db83607d037e89dbe9eefdabb4c5d84cf67999961f1466d9193635974d02a6",
+  "size": 386070,
+  "thae_plain_len": 386070
+ },
+ "res/ArgonAssets/Skyboxes/StarryNight_ft.png": {
+  "sha256": "1fa4f6c11aca2990275d586f8541de7d7baa22f50834251c2b6717d56f93e586",
+  "size": 664986,
+  "thae_plain_len": 664986
+ },
+ "res/ArgonAssets/Skyboxes/StarryNight_lf.png": {
+  "sha256": "17af19254ba7200c5eb0b6cd76cf79bf71506c870e422ec34873b35a38b883ca",
+  "size": 538374,
+  "thae_plain_len": 538374
+ },
+ "res/ArgonAssets/Skyboxes/StarryNight_rt.png": {
+  "sha256": "c4c3822f600f0c77d20140cd30e826f07116318196e45dced74f1f34b966f5bb",
+  "size": 591339,
+  "thae_plain_len": 591339
+ },
+ "res/ArgonAssets/Skyboxes/StarryNight_up.png": {
+  "sha256": "fb19d9b973e9886e348c3a34c90edab4573ba581a44db1c636bf91a25e4d1f92",
+  "size": 584564,
+  "thae_plain_len": 584564
+ },
+ "res/ArgonAssets/Skyboxes/Universe_bk.png": {
+  "sha256": "9ba2eb312780984f78d986843292227c31fc03451fa63cf9e65a76ed480825f8",
+  "size": 634248,
+  "thae_plain_len": 634248
+ },
+ "res/ArgonAssets/Skyboxes/Universe_dn.png": {
+  "sha256": "99c552560b1cd1aab098dc5f6769278b4a8b94602be96df99b1209d3857451a8",
+  "size": 146107,
+  "thae_plain_len": 146107
+ },
+ "res/ArgonAssets/Skyboxes/Universe_ft.png": {
+  "sha256": "4e2543a89ad2a58005a65ead672edfa0e26a606376859e4a2d9d58288e6a0564",
+  "size": 823062,
+  "thae_plain_len": 823062
+ },
+ "res/ArgonAssets/Skyboxes/Universe_lf.png": {
+  "sha256": "4d7baa681522e1db87741d26af5f4954dbade8be7c76f2ca3495ac240be6d64c",
+  "size": 716650,
+  "thae_plain_len": 716650
+ },
+ "res/ArgonAssets/Skyboxes/Universe_rt.png": {
+  "sha256": "105f6c6aa97b5603471143bb940e9bb02048cc2a175dff19a9c2b4b39280871f",
+  "size": 598387,
+  "thae_plain_len": 598387
+ },
+ "res/ArgonAssets/Skyboxes/Universe_up.png": {
+  "sha256": "76656a3eb062827b0469e7f88b73961b94af3cb2e6662f407d291a26c84fcab4",
+  "size": 795029,
+  "thae_plain_len": 795029
+ },
+ "res/Models/CyberRunner.meshbin": {
+  "sha256": "53a0c5328387de1f48ea08e18f548f08e45eb5131b75fd29c645d89b6992cecd",
+  "size": 757112,
+  "thae_plain_len": 757112
+ },
+ "res/Models/CyberRunner_Albedo.png": {
+  "sha256": "6c43ce8637b78b532617d1e38a4f856feba212e855bdb07536828ebd8ce362f1",
+  "size": 283496,
+  "thae_plain_len": 283496
+ },
+ "res/Models/StreetAvatar.meshbin": {
+  "sha256": "d9a10cc432ac313380fcecc5720324b0d06e3b8d6fa6acb3ab40491f15e5fad2",
+  "size": 440594,
+  "thae_plain_len": 440594
+ },
+ "res/Models/StreetAvatar_Albedo.png": {
+  "sha256": "63b3cce7d265573ebe460ba20b371a9cd51b40fb320c8cc83c57294680284627",
+  "size": 1242684,
+  "thae_plain_len": 1242684
+ },
+ "res/PreviewAssets/Agent_Jett.png": {
+  "sha256": "7f393ddd5f5942060752b4d72d1a9e9980914c74f2ab010ba33a1c7d692a4be5",
+  "size": 247094,
+  "thae_plain_len": 247094
+ },
+ "res/PreviewAssets/Agent_Jett_Bg.png": {
+  "sha256": "f0f6ed3e33f760dddcd8243f3ae1620285a536aeb21ab5ca73f062f18b42be41",
+  "size": 28288,
+  "thae_plain_len": 28288
+ },
+ "res/PreviewAssets/Agent_Phoenix.png": {
+  "sha256": "688b652225688fafabd3ba6f11aa6da0e228cc7d549281c488fc18c03c6c8ddd",
+  "size": 252356,
+  "thae_plain_len": 252356
+ },
+ "res/PreviewAssets/Agent_Phoenix_Bg.png": {
+  "sha256": "3bcbc4b6e6d0ef3d231db957bee308adab5a1b82e65d11397781379d685ad0cf",
+  "size": 64130,
+  "thae_plain_len": 64130
+ },
+ "res/PreviewAssets/Agent_Unturned.png": {
+  "sha256": "8f9794098f9e947f2694d288a2c770a7657d1a55e1a99b6fcfe626b9ee597450",
+  "size": 99892,
+  "thae_plain_len": 99892
+ },
+ "res/PreviewAssets/Agent_Unturned_Bg.png": {
+  "sha256": "9a77a9978f4e5fb4a43c2a425c88d61bbce1a6a34f47af65227785c56409dd47",
+  "size": 46265,
+  "thae_plain_len": 46265
+ },
+ "res/PreviewAssets/Agent_Zombie.png": {
+  "sha256": "58d6efc7632c7d48adca8a1023904629bb4453802e1575ec4943853344d937cd",
+  "size": 57859,
+  "thae_plain_len": 57859
+ },
+ "res/PreviewAssets/Prop_Animal.png": {
+  "sha256": "e9057c9e458bdecd028122b6717f5994e0652538ae78dccb2ec7dd340715241e",
+  "size": 42653,
+  "thae_plain_len": 42653
+ },
+ "res/PreviewAssets/Prop_Bed.png": {
+  "sha256": "e91ea0405e58108122d74615d6f3740be2b8dba2ad57cc43f1d6db0173cc9685",
+  "size": 10843,
+  "thae_plain_len": 10843
+ },
+ "res/PreviewAssets/Prop_FlagSpike.png": {
+  "sha256": "5a0ba25edf3b46d6a48418afdafb293f59c29081d25c844078b7883fc3badcea",
+  "size": 12238,
+  "thae_plain_len": 12238
+ },
+ "res/PreviewAssets/Prop_LootCrate.png": {
+  "sha256": "dc1292d120f1e1103efe977e7323dec1da0d9e4148b8e9d4a653160d1a0786d7",
+  "size": 98723,
+  "thae_plain_len": 98723
+ },
+ "res/PreviewAssets/Prop_Sentry.png": {
+  "sha256": "313406fbd5df5f8837a0327b000edb08b0930e767ccca04d5d43494e03ac77a4",
+  "size": 21634,
+  "thae_plain_len": 21634
+ },
+ "res/PreviewAssets/Prop_StorageSafe.png": {
+  "sha256": "1086f479d39d19bf6fa852ae7c3682095c195bbf2de67458151deb0ce1c3df2f",
+  "size": 11227,
+  "thae_plain_len": 11227
+ },
+ "res/PreviewAssets/Prop_Vehicle.png": {
+  "sha256": "9a709119f68960e9f0cb19eee13fa062302bbd8247a6ae8d59dac308728cd10f",
+  "size": 60144,
+  "thae_plain_len": 60144
+ },
+ "res/PreviewAssets/Wep_Maplestrike.png": {
+  "sha256": "e2cef2a0bd1148bfa5d288b504f23439c971b7bc5dba998438312ededcc15fbd",
+  "size": 21683,
+  "thae_plain_len": 21683
+ },
+ "res/PreviewAssets/Wep_MilitaryKnife.png": {
+  "sha256": "8b14f2635baeb689fc0908a0270b88c3221b0a13fb1a9b38ba2e681ce4deee1b",
+  "size": 17021,
+  "thae_plain_len": 17021
+ },
+ "res/PreviewAssets/Wep_Timberwolf.png": {
+  "sha256": "c27fb4a5bb352dfe765a9f8a5d5e30880385cadbd5cad1f1c0f03eb04e70abf1",
+  "size": 15074,
+  "thae_plain_len": 15074
+ },
+ "res/Sounds/01_Skeet_Gamesense.wav": {
+  "sha256": "73d76055b4d0d52f601f9eba929b4ddcd5f60edb41384acaa1e0afb4963b1698",
+  "size": 41606,
+  "thae_plain_len": 41606
+ },
+ "res/Sounds/02_Neverlose.wav": {
+  "sha256": "cc7139c86ce4a3a0ef81d0292b70057329d2cd8a4a6b8ce573f97f34b5a45500",
+  "size": 152168,
+  "thae_plain_len": 152168
+ },
+ "res/Sounds/03_Fatality.wav": {
+  "sha256": "844efd175ceb5917175543d7afddf7144e0c55e739bec88dbadd4d1f5b4fd73d",
+  "size": 79706,
+  "thae_plain_len": 79706
+ },
+ "res/Sounds/04_Primordial.wav": {
+  "sha256": "cda555baf059065b13975732e6b0484d9bbc0175fc6c98477087500bdb421faa",
+  "size": 8906,
+  "thae_plain_len": 8906
+ },
+ "res/Sounds/05_CS_Headshot.wav": {
+  "sha256": "8a35baca2b61db05ebdd586ca3addfd1e427d81a39f78d1197837220377e5f75",
+  "size": 672860,
+  "thae_plain_len": 672860
+ },
+ "res/Sounds/06_Rust_Headshot.wav": {
+  "sha256": "4bf55e058332d81b5d9b9aabff4b8a57f023aaa6739136189a992ad7729cf03b",
+  "size": 68374,
+  "thae_plain_len": 68374
+ },
+ "res/Sounds/07_COD_Hitmarker.wav": {
+  "sha256": "c33bf37e7bd2418c20ec5ec98c6b02c6d2f297556018a97fa46a089501106f84",
+  "size": 11786,
+  "thae_plain_len": 11786
+ },
+ "res/Sounds/08_TF2_Crit.wav": {
+  "sha256": "bd552885186349f506598ec54424348a521a8920dfc9c8ba2542c9de1fa14f5e",
+  "size": 184398,
+  "thae_plain_len": 184398
+ },
+ "res/Sounds/09_Quake_Hit.wav": {
+  "sha256": "ddbb40aa4f4f5aeb3b409230a8b103d7107c6e4cae184b522a6d183f5e862b04",
+  "size": 16974,
+  "thae_plain_len": 16974
+ },
+ "res/Sounds/10_Minecraft_Crit.wav": {
+  "sha256": "ba92916ec6fae2475e2e5db904cfcf724a7a2d45382d0d64baa846660b28a914",
+  "size": 76424,
+  "thae_plain_len": 76424
+ },
+ "res/Sounds/11_Soft_Bell.wav": {
+  "sha256": "a1e359029e73545cffabb58e60b221ecc303683750f452a1fab12b16f345bc91",
+  "size": 235598,
+  "thae_plain_len": 235598
+ },
+ "res/Sounds/12_Apple_Pay.wav": {
+  "sha256": "e894d8f3c282035acfefd07bae710dda3039e1eeb9d811a6fbbd7be76ffe98d9",
+  "size": 248910,
+  "thae_plain_len": 248910
+ },
+ "res/Sounds/13_Vine_Boom.mp3": {
+  "sha256": "3d74db30b2735fdeea7d3a071570ced07d49c42e0076b5ff407a5359226e05a7",
+  "size": 30929,
+  "thae_plain_len": 30929
+ },
+ "res/Sounds/14_Metal_Pipe.mp3": {
+  "sha256": "5693bdb55ec9f6f22a936b8f801a4e60bbdba5d4ff4f054462f5ad074dc7d6d0",
+  "size": 52752,
+  "thae_plain_len": 52752
+ },
+ "res/Sounds/15_Taco_Bell.mp3": {
+  "sha256": "ca74f3524cc26d5df405e466ec647c08f2f358695b22d91180c54d16a1a81f13",
+  "size": 31149,
+  "thae_plain_len": 31149
+ },
+ "res/Sounds/16_Bonk.wav": {
+  "sha256": "c1f5ea226faa3403b75d0c6caf785b3d9d50bd67a98dc12815756a41d3c4950c",
+  "size": 28762,
+  "thae_plain_len": 28762
+ },
+ "res/Sounds/17_Bruh.mp3": {
+  "sha256": "c36f3094b60e6bba6db5ebfbdef4ad7005ace4c0913beb5f0748baa38050c186",
+  "size": 27683,
+  "thae_plain_len": 27683
+ },
+ "res/Sounds/18_Get_Out.mp3": {
+  "sha256": "453b75a2158979009a1e210350dfd20589709324cc0392de5f54ca507c2fd552",
+  "size": 17768,
+  "thae_plain_len": 17768
+ },
+ "res/Sounds/19_Fortnite_Knocked.mp3": {
+  "sha256": "46fcd18a23525b100878ea4b83ecc2aa25c9b51be95c8148146d4f22caa2de43",
+  "size": 16425,
+  "thae_plain_len": 16425
+ },
+ "res/Sounds/20_Windows_Error.mp3": {
+  "sha256": "3a9bf060611b0d585a537a46b3911648c40a3e728b1c5efbf147f33df9915a9e",
+  "size": 15846,
+  "thae_plain_len": 15846
+ },
+ "res/VfxAssets/flame_jet.png": {
+  "sha256": "6d15734bb35ed128af81409cf7f366d3ef0bb0bb710a2b359588ab01d6ddd477",
+  "size": 94430,
+  "thae_plain_len": 94430
+ },
+ "res/VfxAssets/lightning_arc.png": {
+  "sha256": "248b3687be0394d48946520455644c26126f32aeda57e940612f795b6ed0568b",
+  "size": 75873,
+  "thae_plain_len": 75873
+ },
+ "res/VfxAssets/magic_rune.png": {
+  "sha256": "a04c88ee1f80b1573d5d8341a792ad13f6a73f4c81a51622f014736b2f921a6c",
+  "size": 95725,
+  "thae_plain_len": 95725
+ },
+ "res/VfxAssets/muzzle_flash.png": {
+  "sha256": "62823f00e9f742da2e92eb30b55c9f3faf3e3af696bb341bc86662f3f31c2d7e",
+  "size": 76371,
+  "thae_plain_len": 76371
+ },
+ "res/VfxAssets/ring_shockwave.png": {
+  "sha256": "7f3838d3c70d943620574d43324648e17a654dbe6a99881ed90ec72ba1f29443",
+  "size": 83180,
+  "thae_plain_len": 83180
+ },
+ "res/VfxAssets/sakura_petal.png": {
+  "sha256": "790b0c1760d3cf989b083214d83c25e98f84939005ae06e0a9e86b14f3a67122",
+  "size": 13855,
+  "thae_plain_len": 13855
+ },
+ "res/VfxAssets/scorch_crater.png": {
+  "sha256": "e87f44c3be348950708712c4af8a95af2dd91edfa8c69936002a767eb255e8ae",
+  "size": 98469,
+  "thae_plain_len": 98469
+ },
+ "res/VfxAssets/smoke_wisp.png": {
+  "sha256": "292dda48ef1e2fb3594ab511162ac8115d36bb3c5411783e004680e99106b523",
+  "size": 128054,
+  "thae_plain_len": 128054
+ },
+ "res/VfxAssets/snow_crystal.png": {
+  "sha256": "dafa079c2ccd89a9e29c7d3e1ddb22307411138ea2fde7f22a084854b91393db",
+  "size": 20699,
+  "thae_plain_len": 20699
+ },
+ "res/VfxAssets/spark_streak.png": {
+  "sha256": "0c89014b683ef8549cda69a9f3784c4469d458c3820ba1036b7250176ca22872",
+  "size": 53632,
+  "thae_plain_len": 53632
+ },
+ "res/VfxAssets/star_glint.png": {
+  "sha256": "f15746ef534c3d8d5b91ac815cfa7aba92b2edb6ab1108fd173d0f16abe69432",
+  "size": 42450,
+  "thae_plain_len": 42450
+ }
+}
